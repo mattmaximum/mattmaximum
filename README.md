@@ -15,25 +15,19 @@ A retrospective tool where participants are anonymous by design: join with a lin
 **[helios-dashboard](https://github.com/mattmaximum/helios-dashboard)**  
 A real-time solar weather dashboard that visually transforms when geomagnetic storms hit, shifting from calm blue-black to deep crimson at G2+ events, with live NOAA SWPC data for Kp-index, solar wind speed, and interplanetary magnetic field. Developed with an agent-assisted workflow: scoped coding passes by Claude Code, orchestrated and verified through Hermes.
 
+**[reloeval](https://github.com/mattmaximum/reloeval)**  
+A relocation research tool that evaluates US cities across 83 fields in 8 categories, from natural hazards and water security to schools and housing, using an LLM grounded by live web search with a source citation on every field. Opening a GitHub issue triggers the whole pipeline: GitHub Actions runs the evaluation and deploys the results to Pages. Live at [mattmaximum.github.io/reloeval](https://mattmaximum.github.io/reloeval/).
+
 ---
 
 ## What I'm Currently Tinkering With
 
 - **Agentic workflows**: running Claude Code under Hermes Agent with bounded tasks, spend caps, and verified build/lint/test gates before anything merges
-- **Homelab & Virtualization**: container orchestration, virtualized environments, and automated NAS management via Synology
-- **Advanced Networking**: secure mesh networking with Tailscale and enterprise-grade routing via UniFi
+- **Open-weight AI**: local inference on an M5 Max with 128GB of unified memory, running open-weight models without an API
+- **Homelab & Virtualization**: container orchestration, virtualized environments, and automated storage on a Synology DS920+
+- **Advanced Networking**: Tailscale mesh across every node, with a UniFi UDM-SE running dual WAN and automatic failover
 - **Home Automation**: YAML-first Home Assistant configurations with Z-Wave sensor integrations
 - **Self-Hosted Infrastructure**: running and securing personal nodes and hardware integrations end-to-end
-
----
-
-## Technical Toolkit
-
-| Area | Tools |
-|---|---|
-| Languages | TypeScript/React, Python |
-| Infrastructure | Docker, UniFi, Tailscale, Z-Wave |
-| AI & Dev Tooling | Claude Code, Hermes Agent, Warp, VS Code, Gemini |
 
 ---
 
